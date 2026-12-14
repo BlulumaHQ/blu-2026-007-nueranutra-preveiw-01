@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
 import { useCallback, useEffect, useState } from "react";
-import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle2, ChevronLeft, ChevronRight, FileCheck2, Quote, Repeat2, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { HomeHero } from "@/components/HomeHero";
 
 const services = [
   { title: "Turnkey Manufacturing Solutions", image: "/images/services-home-3.jpg" },
@@ -69,22 +69,7 @@ const HomePage = () => {
 
   return (
     <>
-      <section className="relative w-full min-h-[76vh] md:min-h-[82vh] flex items-center bg-cover bg-center" style={{ backgroundImage: "url(/images/hero-home.jpg)" }}>
-        <div className="absolute inset-0 hero-overlay" />
-        <div className="container-site relative z-10 py-16 md:py-24">
-          <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="max-w-3xl">
-            <p className="text-secondary text-xs md:text-sm font-bold uppercase tracking-[0.16em] mb-4">Beyond Baseline Compliance</p>
-            <h1 className="font-heading text-4xl md:text-6xl text-primary-foreground leading-tight">Built Beyond the Baseline.</h1>
-            <p className="mt-4 text-lg md:text-2xl font-semibold text-primary-foreground">NHP Manufacturing Driven by Advanced Compliance.</p>
-            <p className="mt-5 max-w-2xl text-sm md:text-base leading-relaxed text-primary-foreground/85">A Health Canada Site Licence is only the starting point. At NuEra Nutraceuticals, our day-to-day manufacturing standards are built around rigorous SOPs, advanced testing, transparent documentation and repeatable quality control—helping ensure what is on your label is delivered consistently in every batch.</p>
-            <div className="mt-7 flex flex-col sm:flex-row gap-3">
-              <Button asChild size="lg" className="rounded-sm uppercase tracking-wide"><Link to="/contact-us?inquiry=new-product#contact-form">Start a New Product</Link></Button>
-              <Button asChild size="lg" variant="outline" className="rounded-sm border-primary-foreground/70 bg-transparent text-primary-foreground uppercase tracking-wide hover:bg-primary-foreground hover:text-primary"><Link to="/contact-us?inquiry=existing-product#contact-form">Request a Product Assessment</Link></Button>
-            </div>
-            <p className="mt-5 text-xs md:text-sm font-semibold tracking-wide text-primary-foreground/80">Precision. Verification. Consistency. Every Batch.</p>
-          </motion.div>
-        </div>
-      </section>
+      <HomeHero />
 
       <section className="py-12 md:py-16 bg-background">
         <div className="container-site">
