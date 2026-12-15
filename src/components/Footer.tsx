@@ -74,7 +74,7 @@ const Footer = () => {
               </li>
               <li className="flex items-start gap-2 text-sm opacity-80">
                 <Mail size={16} className="mt-0.5 flex-shrink-0" />
-                <span className="min-w-0 [overflow-wrap:anywhere]">enquiry@nueranutra.com</span>
+                <span className="min-w-0 [overflow-wrap:anywhere]">enquiry@<wbr />nueranutra.com</span>
               </li>
               <li className="flex items-start gap-2 text-sm opacity-80">
                 <MapPin size={16} className="mt-0.5 flex-shrink-0" />
