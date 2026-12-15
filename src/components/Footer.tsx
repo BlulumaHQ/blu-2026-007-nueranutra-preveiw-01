@@ -5,7 +5,7 @@ const Footer = () => {
   return (
     <footer className="bg-section-dark text-primary-foreground">
       <div className="container-site py-12 md:py-16">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 lg:gap-12">
           {/* Logo Column */}
           <div className="col-span-2 md:col-span-1">
             <Link to="/">
@@ -65,7 +65,7 @@ const Footer = () => {
           </div>
 
           {/* Contact */}
-          <div>
+          <div className="min-w-0">
             <h4 className="font-heading text-lg mb-4">Contact</h4>
             <ul className="space-y-3">
               <li className="flex items-start gap-2 text-sm opacity-80">
@@ -74,7 +74,7 @@ const Footer = () => {
               </li>
               <li className="flex items-start gap-2 text-sm opacity-80">
                 <Mail size={16} className="mt-0.5 flex-shrink-0" />
-                <span>enquiry@nueranutra.com</span>
+                <span className="min-w-0 [overflow-wrap:anywhere]">enquiry@nueranutra.com</span>
               </li>
               <li className="flex items-start gap-2 text-sm opacity-80">
                 <MapPin size={16} className="mt-0.5 flex-shrink-0" />
