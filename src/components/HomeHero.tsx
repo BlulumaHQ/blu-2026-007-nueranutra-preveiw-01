@@ -4,9 +4,9 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { HeroStage, type HeroSlide } from "@/components/hero-stage";
 
-// Sticky header ≈ 80px (mobile) / 104px (md+).
+// Sticky header 80px (mobile) / 104px (md+). Phone: header+120 · tablet portrait: 70svh · laptop: next section peeks 64px.
 const HERO_H =
-  "h-[max(480px,min(560px,calc(100svh-200px)))] md:h-[min(72svh,660px)] lg:h-[max(520px,min(80svh,750px,calc(100svh-190px)))]";
+  "h-[max(440px,min(560px,calc(100svh-200px)))] md:h-[min(70svh,640px)] lg:h-[max(460px,min(80svh,750px,calc(100svh-168px)))]";
 
 type Cta = { to: string; label: string };
 
@@ -21,7 +21,7 @@ function Statement({ eyebrow, word, line, main = false, primary, secondary, inde
         <span className="h-px w-10 bg-secondary md:w-16" />
         <span className="text-xs font-bold uppercase tracking-[0.18em] text-primary-foreground/85 md:text-sm">{eyebrow}</span>
       </div>
-      <H data-hero-title className="font-heading text-[clamp(52px,12.5vw,176px)] leading-[0.92] tracking-[-0.02em] text-primary-foreground">
+      <H data-hero-title className="font-heading text-[clamp(48px,min(12.5vw,18svh),176px)] leading-[0.92] tracking-[-0.02em] text-primary-foreground">
         {word}
       </H>
       <div className="mt-6 flex flex-col gap-6 md:mt-9 md:flex-row md:items-end md:justify-between md:gap-10">
